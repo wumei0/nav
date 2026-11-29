@@ -732,10 +732,11 @@
           "items": [
             {
               "id": "7_1",
-              "title": "Color Hunt",
-              "href": "https://colorhunt.co/",
-              "description": "色彩搭配",
-              "icon": "/assets/images/logos/colorhunt.webp",
+              "title": "IP信息",
+              "href": "https://ipcheck.ing/#/",
+              "description": "一个更好、更开源的IP工具箱，轻松查看内容。",
+              "icon": "/assets/favicon_1795943216323.svg",
+              "useDefaultIcon": false,
               "enabled": true
             }
           ],
