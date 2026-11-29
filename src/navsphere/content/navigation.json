@@ -813,6 +813,14 @@
             }
           ],
           "enabled": true
+        },
+        {
+          "id": "a3edc5eb-180e-463c-973c-d22bfc2f5b8b",
+          "title": "📥 下载工具",
+          "icon": "Book",
+          "description": "",
+          "enabled": true,
+          "items": []
         }
       ],
       "description": "",
