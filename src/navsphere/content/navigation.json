@@ -765,6 +765,15 @@
               "icon": "/assets/favicon_1795943388151.ico",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795943436270",
+              "title": "Cloudflare测速",
+              "href": "https://speed.cloudflare.com",
+              "description": "Cloudflare提供测速网站speed.cloudflare.com 是一个基于其全球边缘网络的快速互联网测速工具，用户可以检测下载、上传速度、延迟和延迟，评估网络性能。",
+              "icon": "/assets/favicon_1795943435592.png",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ],
           "enabled": true
