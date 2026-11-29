@@ -912,6 +912,14 @@
               "enabled": true
             }
           ]
+        },
+        {
+          "id": "04a413bf-b4eb-424a-b9cb-c428ce102d45",
+          "title": "✍️ 其它工具",
+          "icon": "Book",
+          "description": "",
+          "enabled": true,
+          "items": []
         }
       ],
       "description": "",
