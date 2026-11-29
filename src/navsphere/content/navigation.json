@@ -883,7 +883,17 @@
           "icon": "Book",
           "description": "",
           "enabled": true,
-          "items": []
+          "items": [
+            {
+              "id": "1795944656945",
+              "title": "文件快递柜",
+              "href": "https://share.lanol.cn",
+              "description": "开箱即用的文件快传系统",
+              "icon": "/assets/favicon_1795944657008.png",
+              "useDefaultIcon": false,
+              "enabled": true
+            }
+          ]
         }
       ],
       "description": "",
