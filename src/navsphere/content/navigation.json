@@ -901,6 +901,15 @@
               "icon": "/assets/favicon_1795944710132.png",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795944754904",
+              "title": "局域网传输",
+              "href": "https://localsend.org",
+              "description": "LocalSend 是一款免费、开源、跨平台的文件共享工具，可让您将文件共享到附近的设备。",
+              "icon": "/assets/favicon_1795944744317.ico",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
