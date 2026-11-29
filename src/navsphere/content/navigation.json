@@ -774,6 +774,15 @@
               "icon": "/assets/favicon_1795943435592.png",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795943495050",
+              "title": "IP 纯净度",
+              "href": "https://scamalytics.com/ip",
+              "description": "查询任意 IP 地址以进行欺诈检测。查看欺诈评分，以及包括真实国家/地区、运营商、代理状态和 Tor 状态在内的支持信息。",
+              "icon": "/assets/favicon_1795943494021.png",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ],
           "enabled": true
