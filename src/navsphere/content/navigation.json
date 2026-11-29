@@ -738,6 +738,15 @@
               "icon": "/assets/favicon_1795943216323.svg",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795943261376",
+              "title": "IP地址",
+              "href": "https://iplark.com",
+              "description": "高精度IP归属地查询工具",
+              "icon": "/assets/favicon_1795943259330.png",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ],
           "enabled": true
