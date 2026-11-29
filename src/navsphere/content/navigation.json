@@ -783,6 +783,15 @@
               "icon": "/assets/favicon_1795943494021.png",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795943551582",
+              "title": "IP质量检测",
+              "href": "https://ipjiance.com",
+              "description": "专门用于检测IP地址质量的在线工具，用户可以输入IP来分析其基本信息、运营商归属、代理情况、黑名单状态等，常用于跨境电商、海外社交平台引流和网络安全检测。",
+              "icon": "/assets/favicon_1795943551853.ico",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ],
           "enabled": true
