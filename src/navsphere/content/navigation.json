@@ -876,6 +876,14 @@
               "enabled": true
             }
           ]
+        },
+        {
+          "id": "790c9155-35c1-4674-83b1-5788c954d649",
+          "title": "🚀 文件传输",
+          "icon": "Book",
+          "description": "",
+          "enabled": true,
+          "items": []
         }
       ],
       "description": "",
