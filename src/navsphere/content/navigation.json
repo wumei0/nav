@@ -838,6 +838,15 @@
               "icon": "/assets/favicon_1795944076732.ico",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795944254367",
+              "title": "视频下载",
+              "href": "https://tubedown.cn",
+              "description": "从Bilibili、YouTube、Facebook、Megavideo、Tubeplus、Vimeo 等更多网站下载任何视频。易用免费的在线Dooseen Tubedown Video Downloader。",
+              "icon": "/assets/favicon_1795944255857.png",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
