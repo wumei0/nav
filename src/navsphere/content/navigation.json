@@ -747,6 +747,15 @@
               "icon": "/assets/favicon_1795943259330.png",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795943330496",
+              "title": "Speedtest 测速",
+              "href": "https://www.speedtest.net/",
+              "description": "一款广泛使用的网络测速工具，由Ookla公司开发。它的主要功能是帮助用户快速检测当前网络连接的下载、上传速度和延迟（Ping值），从而降低网络质量。",
+              "icon": "/assets/favicon_1795943329903.ico",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ],
           "enabled": true
