@@ -865,6 +865,15 @@
               "icon": "/assets/favicon_1795944431265.ico",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795944521744",
+              "title": "Video Downloader",
+              "href": "https://steptodown.com",
+              "description": "最简单快捷的视频下载工具，即可免费下载任何在线视频。无需注册，无限下载！只需输入网址即可开始下载。",
+              "icon": "/assets/favicon_1795944530584.png",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
