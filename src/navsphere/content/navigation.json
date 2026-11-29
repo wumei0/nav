@@ -807,7 +807,7 @@
               "title": "IP 信息详情",
               "href": "https://ip.ssss.nyc.mn",
               "description": "一个轻量、免费的在线 IP 地址查询工具，打开即可自动获取并展示当前设备公网 IP 及相关网络信息，界面简洁、无需注册登录",
-              "icon": "https://www.google.com/s2/favicons?sz=128&domain=ip.ssss.nyc.mn",
+              "icon": "/assets/favicon_1795943626406.png",
               "useDefaultIcon": false,
               "enabled": true
             }
