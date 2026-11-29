@@ -820,7 +820,17 @@
           "icon": "Book",
           "description": "",
           "enabled": true,
-          "items": []
+          "items": [
+            {
+              "id": "1795944015293",
+              "title": "FetchV 视频下载",
+              "href": "https://fetchv.net/zh-cn",
+              "description": "FetchV 是一款免费的网页视频下载扩展，支持 Chrome、Edge、Firefox 和其他浏览器，并支持大多数在线视频网站。",
+              "icon": "/assets/favicon_1795944015275.png",
+              "useDefaultIcon": false,
+              "enabled": true
+            }
+          ]
         }
       ],
       "description": "",
