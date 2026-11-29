@@ -792,6 +792,15 @@
               "icon": "/assets/favicon_1795943551853.ico",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795943621368",
+              "title": "IP地址信息",
+              "href": "https://ippure.com",
+              "description": "致力打造最专业、易用的 IP 纯净度检测平台；助力跨境电商、流媒体、AI 大模型及网络爬虫用户的数字化旅程。",
+              "icon": "/assets/favicon_1795943626406.png",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ],
           "enabled": true
