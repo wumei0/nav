@@ -847,6 +847,15 @@
               "icon": "/assets/favicon_1795944255857.png",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795944341784",
+              "title": "AB 下载管理器",
+              "href": "https://abdownloadmanager.com",
+              "description": "开源的桌面下载工具，被很多人视为 IDM（Internet Download Manager）的优秀免费替代品，尤其适合追求无广告、高颜值界面和多线程加速的用户。",
+              "icon": "/assets/favicon_1795944339980.svg",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
