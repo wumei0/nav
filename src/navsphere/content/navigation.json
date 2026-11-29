@@ -713,10 +713,11 @@
             },
             {
               "id": "6_4",
-              "title": "framer",
-              "href": "https://framer.com/",
-              "description": "Design everything from detailed icons to high-fidelity interactions—all in one place.",
-              "icon": "/assets/images/logos/framer.webp",
+              "title": "sms 短信接码",
+              "href": "https://hero-sms.com",
+              "description": "一个提供全球虚拟手机号接收短信验证码的在线服务平台。",
+              "icon": "/assets/favicon_1795943044989.png",
+              "useDefaultIcon": false,
               "enabled": true
             }
           ],
