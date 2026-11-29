@@ -892,6 +892,15 @@
               "icon": "/assets/favicon_1795944657008.png",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795944704137",
+              "title": "私密的文件共享",
+              "href": "https://wormhole.app",
+              "description": "Wormhole 让你能以端到端加密和自动过期链接的方式分享文件。",
+              "icon": "/assets/favicon_1795944710132.png",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
