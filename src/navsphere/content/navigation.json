@@ -829,6 +829,15 @@
               "icon": "/assets/favicon_1795944015275.png",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1795944075338",
+              "title": "Neat Download Manager",
+              "href": "https://www.neatdownloadmanager.com/index.php/en",
+              "description": "免费轻量下载加速工具，支持 macOS & Windows，动态分段提速 + 视频嗅探下载。",
+              "icon": "/assets/favicon_1795944076732.ico",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
