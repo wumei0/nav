@@ -955,6 +955,15 @@
               "icon": "/assets/favicon_1796001473588.png",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1796001544425",
+              "title": "HexHub",
+              "href": "https://www.hexhub.cn",
+              "description": "HexHub 为程序员和运维人员量身打造的一站式开发运维利器。",
+              "icon": "/assets/favicon_1796001549944.png",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
