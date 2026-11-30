@@ -973,6 +973,15 @@
               "icon": "/assets/favicon_1796001607798.ico",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1796001655436",
+              "title": "多国地址生成器",
+              "href": "https://duoguodizhi.com",
+              "description": "快速生成合规格式的海外本土化虚拟身份、地址以及相关周边信息。",
+              "icon": "/assets/favicon_1796001654686.svg",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
