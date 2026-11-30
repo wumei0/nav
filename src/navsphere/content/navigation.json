@@ -964,6 +964,15 @@
               "icon": "/assets/favicon_1796001549944.png",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1796001611289",
+              "title": "智能表格",
+              "href": "https://cheatsheet-nu.vercel.app",
+              "description": "把表格工作从枯燥的单元格输入，升级成了和 AI 对话的体验，让你用自然语言来创建、修改、分析数据，并可直观地画出图表。",
+              "icon": "/assets/favicon_1796001607798.ico",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
