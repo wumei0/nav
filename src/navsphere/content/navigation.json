@@ -1018,6 +1018,15 @@
               "icon": "/assets/favicon_1796002020184.ico",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1796002131573",
+              "title": "易截图 · 仿真截图工具",
+              "href": "https://1jietu.pro",
+              "description": "易截图Pro，做最专业的截图工具，支持截图、编辑、分享、保存等多种功能。",
+              "icon": "/assets/favicon_1796002130584.png",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
