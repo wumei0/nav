@@ -1000,6 +1000,15 @@
               "icon": "/assets/favicon_1796001880777.ico",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1796001932972",
+              "title": "Favicon.is",
+              "href": "https://favicon.is",
+              "description": "快速的 Favicon 获取 API 服务，专门用来帮开发者或网站快速拿到任意网站的网站图标",
+              "icon": "/assets/favicon_1796001945204.ico",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
