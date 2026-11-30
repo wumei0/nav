@@ -928,6 +928,15 @@
               "icon": "/assets/favicon_1796001301378.ico",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1796001361793",
+              "title": "精确时间",
+              "href": "https://time.is",
+              "description": "7,000,000 个地区，58 种语言，与原子钟同步运行。",
+              "icon": "/assets/favicon_1796001359508.ico",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
