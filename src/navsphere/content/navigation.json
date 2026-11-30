@@ -946,6 +946,15 @@
               "icon": "/assets/favicon_1796001422688.png",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1796001476001",
+              "title": "SWIFT代码",
+              "href": "https://bank-codes-hk.com/swift-code-checker",
+              "description": "SWIFT代码工具会根据我们载有10万组独特SWIFT代码的数据库，检查你输入的SWIFT代码是否有效。",
+              "icon": "/assets/favicon_1796001473588.png",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
