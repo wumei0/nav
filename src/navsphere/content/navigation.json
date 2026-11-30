@@ -1009,6 +1009,15 @@
               "icon": "/assets/favicon_1796001945204.ico",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1796002017249",
+              "title": "Iconify图标集",
+              "href": "https://icon-sets.iconify.design",
+              "description": "所有流行的图标集，尽在一个框架中。超过 20 万个开源矢量图标。",
+              "icon": "/assets/favicon_1796002020184.ico",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
