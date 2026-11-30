@@ -937,6 +937,15 @@
               "icon": "/assets/favicon_1796001359508.ico",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1796001420931",
+              "title": "汇率换算器",
+              "href": "https://wise.com/zh-cn/currency-converter",
+              "description": "免费查看最新的外汇汇率广告，并使用 Wise 汇率换算器兑换世界主要货币。",
+              "icon": "/assets/favicon_1796001422688.png",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         }
