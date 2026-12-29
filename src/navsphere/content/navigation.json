@@ -1042,7 +1042,7 @@
               "title": "Microsoft 激活脚本",
               "href": "https://github.com/massgravel/Microsoft-Activation-Scripts",
               "description": "开源Windows和Office激活工具，支持HWID、Ohook、TSforge及在线KMS激活方式，并提供高级故障排除功能。",
-              "icon": "https://massgrave.dev/img/logo.png",
+              "icon": "/assets/img_1798544205700.png",
               "useDefaultIcon": false,
               "enabled": true
             },
