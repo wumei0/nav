@@ -1038,20 +1038,20 @@
           "enabled": true,
           "items": [
             {
-              "id": "1798508146361",
-              "title": "激活 Windows / Office",
-              "href": "https://massgrave.dev",
-              "description": "一款开源的Windows和Office激活工具，支持HWID、Ohook、TSforge及在线KMS激活方式，并提供高级故障排除功能。\n",
-              "icon": "/assets/favicon_1798508158030.png",
-              "useDefaultIcon": false,
-              "enabled": true
-            },
-            {
               "id": "1798508410229",
               "title": "Microsoft 激活脚本",
               "href": "https://github.com/massgravel/Microsoft-Activation-Scripts",
               "description": "开源Windows和Office激活工具，支持HWID、Ohook、TSforge及在线KMS激活方式，并提供高级故障排除功能。",
               "icon": "/assets/favicon_1798508417104.png",
+              "useDefaultIcon": false,
+              "enabled": true
+            },
+            {
+              "id": "1798508146361",
+              "title": "激活 Windows / Office",
+              "href": "https://massgrave.dev",
+              "description": "一款开源的Windows和Office激活工具，支持HWID、Ohook、TSforge及在线KMS激活方式，并提供高级故障排除功能。\n",
+              "icon": "/assets/favicon_1798508158030.png",
               "useDefaultIcon": false,
               "enabled": true
             }
