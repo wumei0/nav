@@ -1051,7 +1051,7 @@
               "title": "激活 Windows / Office",
               "href": "https://massgrave.dev",
               "description": "一款开源的Windows和Office激活工具，支持HWID、Ohook、TSforge及在线KMS激活方式，并提供高级故障排除功能。\n",
-              "icon": "https://massgrave.dev/img/logo.png",
+              "icon": "/assets/img_1798544205700.png",
               "useDefaultIcon": false,
               "enabled": true
             }
