@@ -843,7 +843,7 @@
               "id": "1798799472760",
               "title": "免费下载管理器和 IDM 替代品",
               "href": "https://misterdownloadmanager.com/zh-hans",
-              "description": "一款适用于 Windows、Linux 和 macOS 的免费开源下载管理器，可同时启用全部连接、支持断点续传（崩溃保护）、支持磁力种子下载、抓取网页视频、集成浏览器，提供 87 种语言版本。",
+              "description": "一款终极开源、无污染的下载管理器，完全用 Rust 编写，支持 Windows、Mac 和 Linux 系统。",
               "icon": "/assets/favicon_1798799480028.ico",
               "useDefaultIcon": false,
               "enabled": true
