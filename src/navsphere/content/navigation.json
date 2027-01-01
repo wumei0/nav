@@ -874,6 +874,15 @@
               "icon": "/assets/favicon_1795944530584.png",
               "useDefaultIcon": false,
               "enabled": true
+            },
+            {
+              "id": "1798799472760",
+              "title": "免费下载管理器和 IDM 替代品",
+              "href": "https://misterdownloadmanager.com/zh-hans",
+              "description": "一款适用于 Windows、Linux 和 macOS 的免费开源下载管理器，可同时启用全部连接、支持断点续传（崩溃保护）、支持磁力种子下载、抓取网页视频、集成浏览器，提供 87 种语言版本。",
+              "icon": "/assets/favicon_1798799480028.ico",
+              "useDefaultIcon": false,
+              "enabled": true
             }
           ]
         },
