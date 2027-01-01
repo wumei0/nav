@@ -841,7 +841,7 @@
             },
             {
               "id": "1798799472760",
-              "title": "免费下载管理器和 IDM 替代品",
+              "title": "下载管理器",
               "href": "https://misterdownloadmanager.com/zh-hans",
               "description": "一款终极开源、无污染的下载管理器，完全用 Rust 编写，支持 Windows、Mac 和 Linux 系统。",
               "icon": "/assets/favicon_1798799480028.ico",
